@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harga &amp; Daya Beli — Nusantara dalam Angka</title>
+<meta name="description" content="Harga dan daya beli: inflasi 1,9 persen (2025), UMP DKI Jakarta Rp5.396.761 (2025), dan pengeluaran per kapita Susenas.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header class="situs-header">
+  <div class="baris">
+    <a class="merek" href="index.html"><span class="logo" aria-hidden="true">&#9670;</span><span class="nama">Nusantara dalam Angka</span><span class="tagar">Statistik Indonesia</span></a>
+    <button class="tombol-menu" type="button" aria-expanded="false" aria-controls="nav-utama">☰ Menu</button>
+    <nav class="nav-utama" id="nav-utama" aria-label="Navigasi utama">
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="penduduk.html">Penduduk</a></li>
+        <li><a href="ekonomi.html">Ekonomi</a></li>
+        <li><a href="ketenagakerjaan.html">Ketenagakerjaan</a></li>
+        <li><a href="kemiskinan.html">Kemiskinan &amp; Kesejahteraan</a></li>
+        <li><a class="aktif" href="harga.html" aria-current="page">Harga &amp; Daya Beli</a></li>
+        <li><a href="provinsi.html">Provinsi</a></li>
+        <li><a href="sumber.html">Sumber &amp; Metode</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="pembungkus">
+  <p class="remah"><a href="index.html">Beranda</a> › Harga &amp; Daya Beli</p>
+  <h1>Harga &amp; daya beli: uangnya cukup untuk apa?</h1>
+  <p class="lede">Inflasi 2025 hanya 1,9 persen (World Bank) — harga-harga relatif tenang. Tapi tenang di tingkat nasional belum tentu terasa di dompet: upah minimum antarprovinsi berbeda lebih dari dua kali lipat.</p>
+
+  <div class="kartu-grid">
+    <article class="kartu">
+      <div class="angka">1,9<small>%</small></div>
+      <div class="label">Inflasi</div>
+      <div class="sumber">2025 · World Bank</div>
+    </article>
+    <article class="kartu aksen">
+      <div class="angka">3,7<small>%</small></div>
+      <div class="label">Inflasi pangan</div>
+      <div class="sumber">Juli 2024 · World Bank</div>
+      <div class="catatan">Harga makanan naik lebih cepat dari harga umum — dan makanan adalah porsi terbesar belanja rumah tangga miskin.</div>
+    </article>
+    <article class="kartu">
+      <div class="angka">Rp5.396.761</div>
+      <div class="label">UMP DKI Jakarta 2025</div>
+      <div class="sumber">2025 · naik menjadi Rp5.729.876 pada 2026</div>
+    </article>
+    <article class="kartu aksen">
+      <div class="angka">Rp2.962.412 <small>/bulan</small></div>
+      <div class="label">Pengeluaran per kapita, DKI Jakarta</div>
+      <div class="sumber">Maret 2025 · Susenas BPS</div>
+    </article>
+  </div>
+
+  <h2>Upah minimum provinsi</h2>
+  <div class="grafik">
+    <p class="judul-grafik">UMP 2025, empat provinsi (juta rupiah per bulan)</p>
+    <p class="keterangan">DKI Jakarta tertinggi di antara empat provinsi ini; Jawa Tengah terendah. Sumber: penetapan UMP 2025 masing-masing provinsi.</p>
+    <div id="grafik-ump" aria-label="Grafik batang UMP 2025 empat provinsi"></div>
+  </div>
+  <table>
+    <caption>Upah Minimum Provinsi (UMP), rupiah per bulan</caption>
+    <thead><tr><th>Provinsi</th><th class="angka">UMP 2025</th><th class="angka">UMP 2026</th></tr></thead>
+    <tbody>
+      <tr><td>DKI Jakarta</td><td class="angka">Rp5.396.761</td><td class="angka">Rp5.729.876</td></tr>
+      <tr><td>DI Yogyakarta</td><td class="angka">Rp2.264.080</td><td class="angka">—</td></tr>
+      <tr><td>Jawa Barat</td><td class="angka">Rp2.191.238</td><td class="angka">—</td></tr>
+      <tr><td>Jawa Tengah</td><td class="angka">Rp2.169.349</td><td class="angka">—</td></tr>
+    </tbody>
+  </table>
+  <p class="sumber-tabel">UMP 2026 baru tersedia untuk DKI Jakarta (Rp5.729.876, naik 6,2 persen dari 2025); provinsi lain belum dicantumkan karena angkanya belum terverifikasi di sini.</p>
+  <p>UMP DKI Jakarta 2025 (Rp5.396.761) hampir 2,5 kali UMP Jawa Tengah (Rp2.169.349). Selisih ini mencerminkan biaya hidup — bukan berarti pekerja Jakarta 2,5 kali lebih sejahtera. Untuk melihat apa yang sebenarnya dibelanjakan, lihat Susenas di bawah.</p>
+
+  <h2>Ke mana perginya uang warga Jakarta</h2>
+  <div class="grafik">
+    <p class="judul-grafik">Pengeluaran per kapita sebulan, DKI Jakarta, Maret 2025 (juta rupiah)</p>
+    <p class="keterangan">Rata-rata pengeluaran per kapita sebulan Rp2.962.412. Sumber: Susenas BPS, Maret 2025.</p>
+    <div id="grafik-susenas" aria-label="Grafik batang pengeluaran makanan, bukan makanan, dan total di DKI Jakarta"></div>
+  </div>
+  <table>
+    <caption>Rata-rata pengeluaran per kapita sebulan, DKI Jakarta, Maret 2025 (Susenas BPS)</caption>
+    <thead><tr><th>Kelompok</th><th class="angka">Rupiah per bulan</th><th class="angka">Pangsa</th></tr></thead>
+    <tbody>
+      <tr><td>Makanan</td><td class="angka">Rp1.153.404</td><td class="angka">38,9%</td></tr>
+      <tr><td>Bukan makanan</td><td class="angka">Rp1.809.008</td><td class="angka">61,1%</td></tr>
+      <tr><td><strong>Total</strong></td><td class="angka"><strong>Rp2.962.412</strong></td><td class="angka"><strong>100%</strong></td></tr>
+    </tbody>
+  </table>
+  <p class="sumber-tabel">Pangsa dihitung dari angka di atas (1.153.404 ÷ 2.962.412 = 38,9%; 1.809.008 ÷ 2.962.412 = 61,1%).</p>
+  <p>Di Jakarta, hampir 39 persen pengeluaran per kapita sebulan habis untuk makanan (Maret 2025, Susenas BPS). Bandingkan dengan rata-rata upah nasional Rp3.094.818 per bulan (Februari 2025, BPS, lihat <a href="ketenagakerjaan.html">Ketenagakerjaan</a>): satu orang pekerja rata-rata di Indonesia menghabiskan hampir seluruh upahnya hanya untuk hidup sebulan di Jakarta — dan itu pun sebelum sewa tempat tinggal.</p>
+
+  <div class="pita"><strong>Yang paling terasa:</strong> inflasi pangan 3,7 persen (Juli 2024, yoy) lebih tinggi dari inflasi umum 2,13 persen pada bulan yang sama (BPS). Saat harga makanan naik lebih cepat dari harga lainnya, rumah tangga berpenghasilan rendah — yang porsi makanannya paling besar — yang paling terpukul.</div>
+</main>
+
+<footer class="kaki">
+  <div class="isi">
+    <p><strong>Nusantara dalam Angka</strong> — situs statistik nasional Indonesia yang dibuat mandiri. Angka dari <a href="sumber.html">BPS dan World Bank WDI</a>; desain dan tulisan asli situs ini. Bukan situs resmi pemerintah.</p>
+  </div>
+</footer>
+</body>
+</html>

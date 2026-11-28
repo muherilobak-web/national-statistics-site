@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kemiskinan &amp; Kesejahteraan — Nusantara dalam Angka</title>
+<meta name="description" content="Kemiskinan Indonesia turun ke 8,57 persen (September 2024): kota 6,66 persen, desa 11,34 persen. Tertinggi Papua Pegunungan, terendah Bali.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header class="situs-header">
+  <div class="baris">
+    <a class="merek" href="index.html"><span class="logo" aria-hidden="true">&#9670;</span><span class="nama">Nusantara dalam Angka</span><span class="tagar">Statistik Indonesia</span></a>
+    <button class="tombol-menu" type="button" aria-expanded="false" aria-controls="nav-utama">☰ Menu</button>
+    <nav class="nav-utama" id="nav-utama" aria-label="Navigasi utama">
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="penduduk.html">Penduduk</a></li>
+        <li><a href="ekonomi.html">Ekonomi</a></li>
+        <li><a href="ketenagakerjaan.html">Ketenagakerjaan</a></li>
+        <li><a class="aktif" href="kemiskinan.html" aria-current="page">Kemiskinan &amp; Kesejahteraan</a></li>
+        <li><a href="harga.html">Harga &amp; Daya Beli</a></li>
+        <li><a href="provinsi.html">Provinsi</a></li>
+        <li><a href="sumber.html">Sumber &amp; Metode</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="pembungkus">
+  <p class="remah"><a href="index.html">Beranda</a> › Kemiskinan &amp; Kesejahteraan</p>
+  <h1>Kemiskinan: turun, tapi jurang kota-desa tetap lebar</h1>
+  <p class="lede">Pada September 2024, 8,57 persen penduduk Indonesia hidup di bawah garis kemiskinan (BPS). Enam bulan sebelumnya angkanya 9,0 persen. Kemiskinan turun — tapi di desa, satu dari sembilan orang masih miskin.</p>
+
+  <div class="kartu-grid">
+    <article class="kartu">
+      <div class="angka">8,57<small>%</small></div>
+      <div class="label">Tingkat kemiskinan</div>
+      <div class="sumber">September 2024 · BPS</div>
+    </article>
+    <article class="kartu aksen">
+      <div class="angka">9,0<small>%</small> <small>(25,22 jt orang)</small></div>
+      <div class="label">Kemiskinan enam bulan sebelumnya</div>
+      <div class="sumber">Maret 2024 · BPS</div>
+    </article>
+    <article class="kartu">
+      <div class="angka">11,34<small>%</small></div>
+      <div class="label">Kemiskinan perdesaan</div>
+      <div class="sumber">September 2024 · BPS · perkotaan 6,66%</div>
+    </article>
+    <article class="kartu aksen">
+      <div class="angka">34,4</div>
+      <div class="label">Indeks Gini</div>
+      <div class="sumber">2025 · World Bank · 0 = semua sama rata, 100 = satu orang menguasai semua</div>
+    </article>
+  </div>
+
+  <h2>Tren: Maret ke September 2024</h2>
+  <div class="grafik">
+    <p class="judul-grafik">Tingkat kemiskinan nasional, 2024</p>
+    <p class="keterangan">Persen penduduk di bawah garis kemiskinan. Sumber: BPS, Maret dan September 2024.</p>
+    <div id="grafik-kemiskinan-tren" aria-label="Grafik batang kemiskinan Maret dan September 2024"></div>
+  </div>
+
+  <h2>Kota lawan desa</h2>
+  <div class="grafik">
+    <p class="judul-grafik">Kemiskinan perkotaan vs perdesaan, 2024</p>
+    <p class="keterangan">Persen. Di kedua waktu ukur, kemiskinan desa hampir dua kali lipat kota. Sumber: BPS, 2024.</p>
+    <div id="grafik-kemiskinan-kota-desa" aria-label="Grafik batang kemiskinan kota dan desa Maret dan September 2024"></div>
+  </div>
+  <table>
+    <caption>Kemiskinan menurut wilayah, 2024 (BPS)</caption>
+    <thead><tr><th>Wilayah</th><th class="angka">Maret 2024</th><th class="angka">September 2024</th></tr></thead>
+    <tbody>
+      <tr><td>Nasional</td><td class="angka">9,0%</td><td class="angka">8,57%</td></tr>
+      <tr><td>Perkotaan</td><td class="angka">7,1%</td><td class="angka">6,66%</td></tr>
+      <tr><td>Perdesaan</td><td class="angka">11,8%</td><td class="angka">11,34%</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Jurang antarprovinsi</h2>
+  <table>
+    <caption>Provinsi dengan kemiskinan tertinggi dan terendah, September 2024 (BPS)</caption>
+    <thead><tr><th>Posisi</th><th>Provinsi</th><th class="angka">Tingkat kemiskinan</th></tr></thead>
+    <tbody>
+      <tr><td>Tertinggi</td><td>Papua Pegunungan</td><td class="angka">29,66%</td></tr>
+      <tr><td>Terendah</td><td>Bali</td><td class="angka">±3,8%</td></tr>
+    </tbody>
+  </table>
+  <p>Selisihnya lebih dari 25 poin persen: di Papua Pegunungan, hampir tiga dari sepuluh orang hidup di bawah garis kemiskinan; di Bali, kurang dari satu dari dua puluh lima. Angka provinsi selengkapnya — untuk penduduk — ada di <a href="provinsi.html">halaman Provinsi</a>.</p>
+
+  <h2>Kesejahteraan bukan cuma soal miskin-tidak</h2>
+  <p>Harapan hidup 71,3 tahun (2024, World Bank WDI) dan indeks Gini 34,4 (2025, World Bank) melengkapi gambarnya: orang Indonesia hidup lebih lama dari sebelumnya, dan ketimpangan pengeluarannya berada di tingkat menengah — tidak rata, tapi belum ekstrem. Yang membuat Gini penting: pertumbuhan ekonomi di <a href="ekonomi.html">halaman Ekonomi</a> hanya terasa adil kalau buahnya tidak menumpuk di segelintir orang.</p>
+
+  <div class="pita"><strong>Yang paling terasa:</strong> dalam enam bulan (Maret–September 2024), kemiskinan turun 0,43 poin persen. Itu kemajuan nyata — tapi jurang kota-desa nyaris tidak bergerak: desa 11,34 persen lawan kota 6,66 persen (September 2024, BPS).</div>
+</main>
+
+<footer class="kaki">
+  <div class="isi">
+    <p><strong>Nusantara dalam Angka</strong> — situs statistik nasional Indonesia yang dibuat mandiri. Angka dari <a href="sumber.html">BPS dan World Bank WDI</a>; desain dan tulisan asli situs ini. Bukan situs resmi pemerintah.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ekonomi — Nusantara dalam Angka</title>
+<meta name="description" content="Ekonomi Indonesia: PDB US$1,40 triliun (2024), pertumbuhan 5,0 persen, PDB per kapita US$4.925 dan PPP US$16.472.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header class="situs-header">
+  <div class="baris">
+    <a class="merek" href="index.html"><span class="logo" aria-hidden="true">&#9670;</span><span class="nama">Nusantara dalam Angka</span><span class="tagar">Statistik Indonesia</span></a>
+    <button class="tombol-menu" type="button" aria-expanded="false" aria-controls="nav-utama">☰ Menu</button>
+    <nav class="nav-utama" id="nav-utama" aria-label="Navigasi utama">
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="penduduk.html">Penduduk</a></li>
+        <li><a class="aktif" href="ekonomi.html" aria-current="page">Ekonomi</a></li>
+        <li><a href="ketenagakerjaan.html">Ketenagakerjaan</a></li>
+        <li><a href="kemiskinan.html">Kemiskinan &amp; Kesejahteraan</a></li>
+        <li><a href="harga.html">Harga &amp; Daya Beli</a></li>
+        <li><a href="provinsi.html">Provinsi</a></li>
+        <li><a href="sumber.html">Sumber &amp; Metode</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="pembungkus">
+  <p class="remah"><a href="index.html">Beranda</a> › Ekonomi</p>
+  <h1>Ekonomi: terbesar ke-16 di dunia</h1>
+  <p class="lede">PDB Indonesia mencapai US$1,40 triliun pada 2024 (World Bank WDI) — ekonomi terbesar ke-16 di dunia. Di balik angka besar itu, pendapatan per orangnya masih jauh di bawah negara maju.</p>
+
+  <div class="kontrol" role="group" aria-label="Pilih satuan tampilan">
+    <span class="label">Satuan:</span>
+    <span class="kelompok">
+      <button type="button" data-satuan="rp" aria-pressed="true">Rupiah</button>
+      <button type="button" data-satuan="usd" aria-pressed="false">Dolar AS</button>
+    </span>
+    <span class="catatan">Pengalih ini mengganti angka PDB dan PDB per kapita di kartu bawah.</span>
+  </div>
+
+  <div class="kartu-grid">
+    <article class="kartu">
+      <div class="angka"><span data-rp="Rp22.139,0 triliun" data-usd="US$1,40 triliun">Rp22.139,0 triliun</span></div>
+      <div class="label">PDB harga berlaku</div>
+      <div class="sumber">2024 · BPS (rupiah) / World Bank WDI (dolar AS)</div>
+    </article>
+    <article class="kartu aksen">
+      <div class="angka"><span data-rp="Rp78,6 juta" data-usd="US$4.925">Rp78,6 juta</span></div>
+      <div class="label">PDB per kapita</div>
+      <div class="sumber">2024 · BPS (rupiah) / World Bank WDI (dolar AS)</div>
+    </article>
+    <article class="kartu">
+      <div class="angka">US$16.472</div>
+      <div class="label">PDB per kapita PPP</div>
+      <div class="sumber">2024 · World Bank WDI · penyesuaian daya beli</div>
+      <div class="catatan">PPP mengukur apa yang bisa dibeli uang itu di dalam negeri — lebih tinggi dari angka nominal karena harga di Indonesia lebih murah.</div>
+    </article>
+    <article class="kartu aksen">
+      <div class="angka">US$4.910</div>
+      <div class="label">GNI per kapita, metode Atlas</div>
+      <div class="sumber">2024 · World Bank WDI</div>
+    </article>
+  </div>
+
+  <h2>Lima tahun pertumbuhan</h2>
+  <div class="grafik">
+    <p class="judul-grafik">Pertumbuhan ekonomi riil, 2020–2024</p>
+    <p class="keterangan">Persen per tahun. Sumber: World Bank WDI; angka BPS sejalan.</p>
+    <div id="grafik-pertumbuhan-ekonomi" aria-label="Grafik batang pertumbuhan ekonomi 2020 sampai 2024"></div>
+  </div>
+  <table>
+    <caption>Pertumbuhan ekonomi riil per tahun</caption>
+    <thead><tr><th>Tahun</th><th class="angka">Pertumbuhan</th><th>Catatan</th></tr></thead>
+    <tbody>
+      <tr><td>2020</td><td class="angka">−2,1%</td><td>Tahun pandemi: ekonomi menyusut</td></tr>
+      <tr><td>2021</td><td class="angka">3,7%</td><td>Pemulihan dimulai</td></tr>
+      <tr><td>2022</td><td class="angka">5,3%</td><td>Tertinggi dalam lima tahun ini</td></tr>
+      <tr><td>2023</td><td class="angka">5,1%</td><td>Stabil di atas 5 persen</td></tr>
+      <tr><td>2024</td><td class="angka">5,0%</td><td>Tetap di kisaran 5 persen</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Catatan tentang angka BPS</h2>
+  <p>Angka PDB rupiah di atas berasal dari BPS: PDB harga berlaku 2024 sebesar Rp22.139,0 triliun dan PDB per kapita Rp78,6 juta. Dua hal yang perlu dicatat:</p>
+  <ul>
+    <li><strong>Angka 2023 bersifat sementara</strong> dan <strong>angka 2024 bersifat sangat sementara</strong> — BPS masih bisa merevisinya saat data yang lebih lengkap masuk.</li>
+    <li>Angka dolar AS (US$1,40 triliun dan US$4.925) berasal dari World Bank WDI 2024, sehingga memakai kurs dan pembulatan yang berbeda dari angka rupiah BPS. Keduanya benar dalam satuannya masing-masing.</li>
+  </ul>
+
+  <div class="pita"><strong>Intinya:</strong> ekonomi Indonesia besar karena penduduknya banyak — peringkat ke-16 dunia — tapi PDB per kapita US$4.925 (2024) menunjukkan pendapatan rata-rata per orangnya masih di kelompok menengah. PPP US$16.472 memberi gambaran yang lebih longgar karena harga di dalam negeri lebih murah.</div>
+</main>
+
+<footer class="kaki">
+  <div class="isi">
+    <p><strong>Nusantara dalam Angka</strong> — situs statistik nasional Indonesia yang dibuat mandiri. Angka dari <a href="sumber.html">BPS dan World Bank WDI</a>; desain dan tulisan asli situs ini. Bukan situs resmi pemerintah.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penduduk — Nusantara dalam Angka</title>
+<meta name="description" content="Penduduk Indonesia 283,5 juta jiwa (2024): kelompok usia, kepadatan, perkotaan, harapan hidup, dan fertilitas.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header class="situs-header">
+  <div class="baris">
+    <a class="merek" href="index.html"><span class="logo" aria-hidden="true">&#9670;</span><span class="nama">Nusantara dalam Angka</span><span class="tagar">Statistik Indonesia</span></a>
+    <button class="tombol-menu" type="button" aria-expanded="false" aria-controls="nav-utama">☰ Menu</button>
+    <nav class="nav-utama" id="nav-utama" aria-label="Navigasi utama">
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a class="aktif" href="penduduk.html" aria-current="page">Penduduk</a></li>
+        <li><a href="ekonomi.html">Ekonomi</a></li>
+        <li><a href="ketenagakerjaan.html">Ketenagakerjaan</a></li>
+        <li><a href="kemiskinan.html">Kemiskinan &amp; Kesejahteraan</a></li>
+        <li><a href="harga.html">Harga &amp; Daya Beli</a></li>
+        <li><a href="provinsi.html">Provinsi</a></li>
+        <li><a href="sumber.html">Sumber &amp; Metode</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="pembungkus">
+  <p class="remah"><a href="index.html">Beranda</a> › Penduduk</p>
+  <h1>Penduduk: 283,5 juta orang</h1>
+  <p class="lede">Indonesia adalah negara berpenduduk terbanyak ke-4 di dunia (2024, World Bank WDI). Lebih dari separuh penduduknya tinggal di kota, dan dua dari tiga orang berada di usia produktif.</p>
+
+  <div class="kartu-grid">
+    <article class="kartu">
+      <div class="angka">283,5 <small>juta jiwa</small></div>
+      <div class="label">Total penduduk</div>
+      <div class="sumber">2024 · World Bank WDI · peringkat ke-4 dunia</div>
+    </article>
+    <article class="kartu aksen">
+      <div class="angka">±149 <small>jiwa/km²</small></div>
+      <div class="label">Kepadatan penduduk</div>
+      <div class="sumber">2024 · World Bank WDI</div>
+    </article>
+    <article class="kartu">
+      <div class="angka">0,8<small>%</small> <small>per tahun</small></div>
+      <div class="label">Laju pertumbuhan penduduk</div>
+      <div class="sumber">2024 · World Bank WDI</div>
+    </article>
+    <article class="kartu aksen">
+      <div class="angka">58,8<small>%</small></div>
+      <div class="label">Penduduk perkotaan</div>
+      <div class="sumber">2024 · World Bank WDI</div>
+    </article>
+  </div>
+
+  <h2>Siapa saja mereka, menurut usia</h2>
+  <div class="grafik">
+    <p class="judul-grafik">Penduduk menurut kelompok usia, 2024</p>
+    <p class="keterangan">Persen dari total penduduk. Sumber: World Bank WDI 2024.</p>
+    <div id="grafik-usia" aria-label="Grafik batang kelompok usia penduduk"></div>
+  </div>
+  <table>
+    <caption>Kelompok usia penduduk, 2024</caption>
+    <thead><tr><th>Kelompok usia</th><th class="angka">Pangsa</th><th>Arti</th></tr></thead>
+    <tbody>
+      <tr><td>0–14 tahun</td><td class="angka">24,6%</td><td>Anak-anak</td></tr>
+      <tr><td>15–64 tahun</td><td class="angka">68,1%</td><td>Usia produktif — dihitung dari dua angka di atas (100 − 24,6 − 7,3)</td></tr>
+      <tr><td>65 tahun ke atas</td><td class="angka">7,3%</td><td>Lansia</td></tr>
+    </tbody>
+  </table>
+  <p class="sumber-tabel">Sumber: World Bank WDI, 2024. Angka 15–64 tahun adalah hitungan turunan, bukan angka resmi yang diterbitkan.</p>
+  <p>Dengan 68,1 persen penduduk di usia produktif, Indonesia sedang berada di masa bonus demografi: banyak yang bekerja, relatif sedikit yang ditanggung. Bonus ini hanya jadi keuntungan kalau lapangan kerja dan keterampilannya ikut tumbuh — lihat <a href="ketenagakerjaan.html">Ketenagakerjaan</a>.</p>
+
+  <h2>Berapa lama orang hidup</h2>
+  <div class="grafik">
+    <p class="judul-grafik">Harapan hidup saat lahir, 2024</p>
+    <p class="keterangan">Tahun. Perempuan hidup rata-rata 4,2 tahun lebih lama daripada laki-laki. Sumber: World Bank WDI 2024.</p>
+    <div id="grafik-harapan-hidup" aria-label="Grafik batang harapan hidup perempuan, laki-laki, dan rata-rata"></div>
+  </div>
+  <table>
+    <caption>Harapan hidup dan fertilitas</caption>
+    <thead><tr><th>Ukuran</th><th class="angka">Nilai</th><th>Tahun &amp; sumber</th></tr></thead>
+    <tbody>
+      <tr><td>Harapan hidup, total</td><td class="angka">71,3 tahun</td><td>2024 · World Bank WDI</td></tr>
+      <tr><td>Harapan hidup, perempuan</td><td class="angka">73,4 tahun</td><td>2024 · World Bank WDI</td></tr>
+      <tr><td>Harapan hidup, laki-laki</td><td class="angka">69,2 tahun</td><td>2024 · World Bank WDI</td></tr>
+      <tr><td>Fertilitas (kelahiran per perempuan)</td><td class="angka">2,1</td><td>2023 · World Bank WDI</td></tr>
+    </tbody>
+  </table>
+  <p>Fertilitas 2,1 kelahiran per perempuan (2023) berada tepat di angka pengganti generasi — rata-rata setiap perempuan melahirkan dua anak yang menggantikan kedua orang tuanya. Bersama laju tumbuh penduduk sekitar 0,8 persen per tahun, ini menjelaskan mengapa penduduk Indonesia masih bertambah, tapi pelan.</p>
+
+  <div class="pita"><strong>Yang paling terasa:</strong> 58,8 persen penduduk tinggal di kota (2024). Indonesia bukan lagi negara desa — kota-kota besarnya menampung lebih dari separuh bangsa. Perbandingan antarprovinsi ada di <a href="provinsi.html">halaman Provinsi</a>.</div>
+</main>
+
+<footer class="kaki">
+  <div class="isi">
+    <p><strong>Nusantara dalam Angka</strong> — situs statistik nasional Indonesia yang dibuat mandiri. Angka dari <a href="sumber.html">BPS dan World Bank WDI</a>; desain dan tulisan asli situs ini. Bukan situs resmi pemerintah.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Provinsi — Nusantara dalam Angka</title>
+<meta name="description" content="Tujuh provinsi terpadat di Indonesia 2024 menurut BPS: Jawa Barat 50,3 juta jiwa, Jawa Timur 41,9 juta, Jawa Tengah 37,9 juta.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header class="situs-header">
+  <div class="baris">
+    <a class="merek" href="index.html"><span class="logo" aria-hidden="true">&#9670;</span><span class="nama">Nusantara dalam Angka</span><span class="tagar">Statistik Indonesia</span></a>
+    <button class="tombol-menu" type="button" aria-expanded="false" aria-controls="nav-utama">☰ Menu</button>
+    <nav class="nav-utama" id="nav-utama" aria-label="Navigasi utama">
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="penduduk.html">Penduduk</a></li>
+        <li><a href="ekonomi.html">Ekonomi</a></li>
+        <li><a href="ketenagakerjaan.html">Ketenagakerjaan</a></li>
+        <li><a href="kemiskinan.html">Kemiskinan &amp; Kesejahteraan</a></li>
+        <li><a href="harga.html">Harga &amp; Daya Beli</a></li>
+        <li><a class="aktif" href="provinsi.html" aria-current="page">Provinsi</a></li>
+        <li><a href="sumber.html">Sumber &amp; Metode</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="pembungkus">
+  <p class="remah"><a href="index.html">Beranda</a> › Provinsi</p>
+  <h1>Provinsi: di mana orang Indonesia tinggal</h1>
+  <p class="lede">Tiga provinsi di Pulau Jawa — Jawa Barat, Jawa Timur, dan Jawa Tengah — menampung hampir setengah penduduk Indonesia. Tabel di bawah hanya memuat provinsi yang angkanya terverifikasi dari BPS 2024; provinsi lain tidak kami cantumkan daripada memakai angka yang belum pasti.</p>
+
+  <div class="grafik">
+    <p class="judul-grafik">Tujuh provinsi terpadat, 2024 (juta jiwa)</p>
+    <p class="keterangan">Sumber: BPS, 2024. Jawa Barat sendiri menampung 17,9 persen penduduk nasional.</p>
+    <div id="grafik-provinsi" aria-label="Grafik batang tujuh provinsi terpadat"></div>
+  </div>
+
+  <h2>Tabel provinsi</h2>
+  <div class="kontrol">
+    <label for="cari-provinsi">Cari provinsi:</label>
+    <input type="search" id="cari-provinsi" placeholder="mis. Jawa Barat" aria-label="Cari provinsi">
+    <label for="urut-provinsi">Urutkan:</label>
+    <select id="urut-provinsi" aria-label="Urutkan tabel provinsi">
+      <option value="penduduk-turun">Penduduk terbanyak dulu</option>
+      <option value="penduduk-naik">Penduduk tersedikit dulu</option>
+      <option value="nama">Nama A–Z</option>
+      <option value="pangsa-turun">Pangsa terbesar dulu</option>
+    </select>
+  </div>
+  <table>
+    <caption>Penduduk menurut provinsi, 2024 (BPS)</caption>
+    <thead><tr><th>Provinsi</th><th class="angka">Penduduk (jiwa)</th><th class="angka">Pangsa nasional</th></tr></thead>
+    <tbody id="tubuh-provinsi">
+      <tr data-nama="Jawa Barat" data-penduduk="50345190" data-pangsa="17.9"><td>Jawa Barat</td><td class="angka">50.345.190</td><td class="angka">17,9%</td></tr>
+      <tr data-nama="Jawa Timur" data-penduduk="41919910" data-pangsa="14.9"><td>Jawa Timur</td><td class="angka">41.919.910</td><td class="angka">14,9%</td></tr>
+      <tr data-nama="Jawa Tengah" data-penduduk="37892280" data-pangsa="13.5"><td>Jawa Tengah</td><td class="angka">37.892.280</td><td class="angka">13,5%</td></tr>
+      <tr data-nama="Sumatera Utara" data-penduduk="15588500" data-pangsa="5.5"><td>Sumatera Utara</td><td class="angka">15.588.500</td><td class="angka">5,5%</td></tr>
+      <tr data-nama="Banten" data-penduduk="12431390" data-pangsa="4.4"><td>Banten</td><td class="angka">12.431.390</td><td class="angka">4,4%</td></tr>
+      <tr data-nama="DKI Jakarta" data-penduduk="10684900" data-pangsa="3.8"><td>DKI Jakarta</td><td class="angka">10.684.900</td><td class="angka">3,8%</td></tr>
+      <tr data-nama="Sulawesi Selatan" data-penduduk="9463400" data-pangsa="3.4"><td>Sulawesi Selatan</td><td class="angka">9.463.400</td><td class="angka">3,4%</td></tr>
+    </tbody>
+  </table>
+  <p class="pesan-kosong" id="pesan-provinsi-kosong" style="display:none">Tidak ada provinsi yang cocok dengan pencarian itu. Coba kata lain, misalnya “Jawa”.</p>
+  <p class="sumber-tabel">Sumber: BPS, “Laporan Jumlah Penduduk Menurut Provinsi di Indonesia”, 2024; angka DKI Jakarta dan Sulawesi Selatan dari rilis BPS 2024 yang sama. Pangsa dihitung terhadap total nasional 281,6 juta jiwa (BPS, 2024). Tujuh provinsi ini mencakup 63,4 persen penduduk nasional.</p>
+
+  <h2>Mengapa hanya tujuh?</h2>
+  <p>Indonesia punya 38 provinsi, tapi halaman ini hanya menampilkan tujuh yang angkanya bisa kami verifikasi langsung dari publikasi BPS 2024. Menampilkan 38 baris dengan angka yang separuhnya tidak pasti akan lebih menyesatkan daripada tabel pendek yang bisa dipertanggungjawabkan. Ketujuh provinsi ini saja sudah mencakup 63,4 persen penduduk nasional — ceritanya sudah jelas: Indonesia sangat terkonsentrasi di Jawa.</p>
+  <p>Perbandingan wilayah yang sudah terverifikasi juga ada di <a href="kemiskinan.html">halaman Kemiskinan</a>: Papua Pegunungan tertinggi (29,66 persen) dan Bali terendah (3,8 persen) pada September 2024.</p>
+
+  <div class="pita"><strong>Yang paling terasa:</strong> Jawa Barat (50.345.190 jiwa, 2024) saja berpenduduk hampir lima kali DKI Jakarta (10.684.900 jiwa, 2024) — dan hampir separuh penduduk Indonesia tinggal di tiga provinsi: Jawa Barat, Jawa Timur, dan Jawa Tengah.</div>
+</main>
+
+<footer class="kaki">
+  <div class="isi">
+    <p><strong>Nusantara dalam Angka</strong> — situs statistik nasional Indonesia yang dibuat mandiri. Angka dari <a href="sumber.html">BPS dan World Bank WDI</a>; desain dan tulisan asli situs ini. Bukan situs resmi pemerintah.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nusantara dalam Angka — Statistik Nasional Indonesia</title>
+<meta name="description" content="Atlas interaktif angka-angka Indonesia: penduduk, ekonomi, kerja, kemiskinan, dan harga. Setiap angka disertai tahun dan sumbernya.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header class="situs-header">
+  <div class="baris">
+    <a class="merek" href="index.html"><span class="logo" aria-hidden="true">&#9670;</span><span class="nama">Nusantara dalam Angka</span><span class="tagar">Statistik Indonesia</span></a>
+    <button class="tombol-menu" type="button" aria-expanded="false" aria-controls="nav-utama">☰ Menu</button>
+    <nav class="nav-utama" id="nav-utama" aria-label="Navigasi utama">
+      <ul>
+        <li><a class="aktif" href="index.html" aria-current="page">Beranda</a></li>
+        <li><a href="penduduk.html">Penduduk</a></li>
+        <li><a href="ekonomi.html">Ekonomi</a></li>
+        <li><a href="ketenagakerjaan.html">Ketenagakerjaan</a></li>
+        <li><a href="kemiskinan.html">Kemiskinan &amp; Kesejahteraan</a></li>
+        <li><a href="harga.html">Harga &amp; Daya Beli</a></li>
+        <li><a href="provinsi.html">Provinsi</a></li>
+        <li><a href="sumber.html">Sumber &amp; Metode</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="pembungkus">
+  <p class="remah">Beranda</p>
+  <h1>Satu negara, dalam angka.</h1>
+  <p class="lede">Indonesia dalam satu tatapan: berapa orangnya, seberapa besar ekonominya, dan bagaimana hidup warganya — semuanya dengan tahun dan sumber yang jelas, tanpa angka yang mengambang.</p>
+
+  <section aria-label="Enam angka utama">
+    <div class="kartu-grid">
+      <article class="kartu">
+        <div class="angka">283,5 <small>juta jiwa</small></div>
+        <div class="label">Penduduk</div>
+        <div class="sumber">2024 · World Bank WDI · peringkat ke-4 terbanyak di dunia</div>
+      </article>
+      <article class="kartu aksen">
+        <div class="angka">US$1,40 <small>triliun</small></div>
+        <div class="label">PDB harga berlaku</div>
+        <div class="sumber">2024 · World Bank WDI · ekonomi terbesar ke-16 di dunia</div>
+      </article>
+      <article class="kartu">
+        <div class="angka">US$4.925</div>
+        <div class="label">PDB per kapita</div>
+        <div class="sumber">2024 · World Bank WDI · PPP: US$16.472</div>
+      </article>
+      <article class="kartu aksen">
+        <div class="angka">5,0<small>%</small></div>
+        <div class="label">Pertumbuhan ekonomi</div>
+        <div class="sumber">2024 · World Bank WDI · empat tahun berturut-turut 3,7% atau lebih sejak 2021</div>
+      </article>
+      <article class="kartu">
+        <div class="angka">4,8<small>%</small></div>
+        <div class="label">Pengangguran</div>
+        <div class="sumber">Februari 2024 · BPS (Sakernas)</div>
+      </article>
+      <article class="kartu aksen">
+        <div class="angka">9,0<small>%</small></div>
+        <div class="label">Kemiskinan</div>
+        <div class="sumber">Maret 2024 · BPS · 25,22 juta orang</div>
+      </article>
+    </div>
+  </section>
+
+  <section aria-label="Grafik utama">
+    <h2>Lihat angkanya bergerak</h2>
+    <div class="kontrol" role="group" aria-label="Pilih metrik grafik">
+      <span class="label">Metrik:</span>
+      <span class="kelompok">
+        <button type="button" data-metrik="pertumbuhan" aria-pressed="true">Pertumbuhan</button>
+        <button type="button" data-metrik="pdb" aria-pressed="false">PDB total</button>
+        <button type="button" data-metrik="perkapita" aria-pressed="false">PDB per kapita</button>
+      </span>
+    </div>
+    <div class="grafik">
+      <p class="judul-grafik" id="judul-grafik-utama">Pertumbuhan ekonomi riil 2020–2024</p>
+      <p class="keterangan" id="ket-grafik-utama">Persen per tahun. 2020 minus 2,1 persen — tahun pandemi. Sumber: World Bank WDI; angka BPS sejalan.</p>
+      <div id="grafik-utama" aria-label="Grafik batang pertumbuhan ekonomi 2020 sampai 2024"></div>
+    </div>
+  </section>
+
+  <section aria-label="Sekilas Indonesia">
+    <h2>Indonesia sekilas</h2>
+    <table>
+      <caption>Fakta dasar — setiap baris disertai tahunnya</caption>
+      <thead><tr><th>Hal</th><th>Angka</th><th>Tahun &amp; sumber</th></tr></thead>
+      <tbody>
+        <tr><td>Ibu kota</td><td>Jakarta</td><td>—</td></tr>
+        <tr><td>Bahasa resmi</td><td>Bahasa Indonesia</td><td>—</td></tr>
+        <tr><td>Mata uang</td><td>Rupiah</td><td>—</td></tr>
+        <tr><td>Luas daratan</td><td class="angka">1.892.555 km²</td><td>World Bank WDI</td></tr>
+        <tr><td>Jumlah provinsi</td><td class="angka">38</td><td>—</td></tr>
+        <tr><td>Kepadatan penduduk</td><td class="angka">±149 jiwa/km²</td><td>2024 · World Bank WDI</td></tr>
+        <tr><td>Penduduk perkotaan</td><td class="angka">58,8%</td><td>2024 · World Bank WDI</td></tr>
+        <tr><td>Harapan hidup</td><td class="angka">71,3 tahun</td><td>2024 · World Bank WDI</td></tr>
+        <tr><td>Indeks Gini</td><td class="angka">34,4</td><td>2025 · World Bank</td></tr>
+        <tr><td>Inflasi</td><td class="angka">1,9%</td><td>2025 · World Bank</td></tr>
+      </tbody>
+    </table>
+    <p class="sumber-tabel">Kepadatan dihitung dari penduduk 283,5 juta jiwa dibagi luas daratan; angka ±149 jiwa/km² mengikuti pembulatan World Bank WDI 2024.</p>
+  </section>
+
+  <section aria-label="Jelajahi bagian lain">
+    <h2>Jelajahi lebih dalam</h2>
+    <div class="daftar-bagian">
+      <a href="penduduk.html"><strong>Penduduk</strong>Siapa saja 283,5 juta orang Indonesia: usia, kota, dan harapan hidup.</a>
+      <a href="ekonomi.html"><strong>Ekonomi</strong>PDB, pertumbuhan lima tahun, dan posisi Indonesia di dunia.</a>
+      <a href="ketenagakerjaan.html"><strong>Ketenagakerjaan</strong>Siapa yang bekerja, berapa upahnya, dan siapa yang masih mencari kerja.</a>
+      <a href="kemiskinan.html"><strong>Kemiskinan &amp; Kesejahteraan</strong>Ke mana arah garis kemiskinan, dari kota sampai desa.</a>
+      <a href="harga.html"><strong>Harga &amp; Daya Beli</strong>Inflasi, upah minimum provinsi, dan belanja rumah tangga.</a>
+      <a href="provinsi.html"><strong>Provinsi</strong>Tujuh provinsi terpadat, bisa diurutkan dan dicari.</a>
+      <a href="sumber.html"><strong>Sumber &amp; Metode</strong>Dari mana semua angka ini berasal dan bagaimana membacanya.</a>
+    </div>
+  </section>
+
+  <div class="pita">
+    <strong>Cara membaca situs ini:</strong> setiap angka ditemani tahunnya. Kalau sebuah angka ditulis “dihitung”, itu berarti angka turunan dari dua angka terverifikasi di atasnya — bukan angka resmi. Penjelasan lengkapnya ada di <a href="sumber.html">Sumber &amp; Metode</a>.
+  </div>
+</main>
+
+<footer class="kaki">
+  <div class="isi">
+    <p><strong>Nusantara dalam Angka</strong> — situs statistik nasional Indonesia yang dibuat mandiri. Angka dari <a href="sumber.html">BPS dan World Bank WDI</a>; desain dan tulisan asli situs ini. Bukan situs resmi pemerintah.</p>
+  </div>
+</footer>
+</body>
+</html>
